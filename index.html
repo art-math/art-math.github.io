@@ -1,134 +1,214 @@
-<style>
-html {
-  font-family: "Inconsolata", monospace;
-  word-spacing: 1px;
-  -ms-text-size-adjust: 100%;
-  -webkit-text-size-adjust: 100%;
-  -moz-osx-font-smoothing: grayscale;
-  -webkit-font-smoothing: antialiased;
-  box-sizing: border-box;
-}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Alex R. Taylor — mathematical research in differential geometry and index theory, publications, talks, and expository notes.">
+  <title>Alex R. Taylor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
 
-body {
-  margin: 0;
-  line-height: 1.6;
-  font-size: 15px;
-  color: #111;
-  box-sizing: border-box;
-}
+  <div class="site">
+    <header class="site-header">
+      <h1>Alex R. Taylor</h1>
+      <!-- Update this short biography when your position changes. -->
+      <p class="site-description">Postdoctoral Fellow at BICMR, Peking University. </p>
 
-::selection {
-  background: #0f877f;
-  /* WebKit/Blink Browsers */
-}
+      <nav aria-label="Main navigation">
+        <ul class="nav">
+          <li><a href="#about">About me</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#conferences">Conferences</a></li>
+          <li><a href="#notes">Notes</a></li>
+        </ul>
+      </nav>
+    </header>
 
-::-moz-selection {
-  background: #0f877f;
-  /* Gecko Browsers */
-}
+    <main id="main" tabindex="-1">
+      <section class="section" id="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About me</h2>
+        <div class="section-content about-content">
+          <img class="portrait" src="assets/image.jpg" alt="Portrait of Alex R. Taylor" width="828" height="827">
 
-.mathjax-commands {
-  display: none;
-}
+          <!-- Replace the bracketed placeholders with the relevant details. -->
+          <dl class="biography">
+            <div>
+              <dt>Postdoctoral research</dt>
+              <dd>2026-current, BICMR, Peking University<br>Advisor: Gang Tian</dd>
 
-a {
-  color: #0a3c58;
-  font-family: "Inconsolata", monospace;
-  text-decoration: none;
-  border-bottom: 1px dashed #0a3c58;
-  line-height: 15px;
-}
+</dd>
+            </div>
+            <div>
+              <dt>Graduate degree</dt>
+              <dd>PhD in Mathematics, University of Illinois Urbana-Champaign<br>Advisor: Pierre Albin<br>
+Thesis: <em>An index formula for families of end-periodic Dirac operators</em> </dd>
+            </div>
+<div>
+              <dt>Undergraduate degree</dt>
+              <dd>BS in Mathematics, The University of Texas at Dallas </dd>
+            </div>
+            <div>
+              <dt>Contact</dt>
+              <dd>alext3 (at) illinois.edu<br>alexrt.math (at) gmail.com
+</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
 
-a:hover {
-  border-bottom: 1px solid #0a3c58;
-}
+      <section class="section" id="research" aria-labelledby="research-heading">
+        <h2 id="research-heading">Research</h2>
+        <div class="section-content">
+          <p>I'm broadly interested in differential geometry, gauge theory, and index theory. My current research is centered around analysis on non-compact manifolds and singular spaces, as well as eta invariants and gauge-theoretic invariants. </p>
 
-.app {
-  display: block;
-  max-width: 1000px;
-  margin: 0 auto;
-}
-.app > * {
-  box-sizing: border-box;
-}
-.app > hr {
-  display: block;
-  margin: 30px 20px;
-}
-.app .heading {
-  position: static;
-  width: 100%;
-  height: auto;
-  padding: 40px 20px 0px 20px;
-  z-index: 3;
-}
-.app .heading span.title {
-  font-size: 18px;
-}
-.app .heading span.title a {
-  border-bottom: 0;
-  font-family: "Inconsolata", monospace;
-  font-weight: bold;
-  color: #111;
-  line-height: 1.2;
-  display: block;
-  margin-block-end: 0.67em;
-  margin-inline-start: 0px;
-  margin-inline-end: 0px;
-}
-.app .heading span.description {
-  color: #111;
-}
+          <div class="subsection-heading">
+            <h3>Publications and preprints</h3>
+            <a class="scholar-link" href="https://scholar.google.com/citations?user=ks0EDjAAAAAJ&amp;hl=en">Google Scholar</a>
+          </div>
+          <ol class="bibliography">
 
-.app .heading .nav > li > ul {
-  padding-left: 20px;
-}
-.app .heading .nav > li > ul > li > a.active {
-  font-weight: bold;
-}
+            <li>
+              <cite>The topology of end-periodic smoothing operators.</cite><span class="reference-details"> Submitted. <a href="https://arxiv.org/abs/2611.11722">arXiv:2611.11722</a>.</span>
+            </li>
 
-.app .content {
-  box-sizing: border-box;
-  padding: 0px 20px 0px 20px;
-  margin-left: 0;
-  width: 100%;
-}
+            <li>
+              <cite>Spectral asymmetry, supersymmetry and the equivariant Riemann-Roch defect.</cite><span class="reference-details"> With G. Jayasinghe and X. Yu. <a href="https://arxiv.org/abs/2603.26057">arXiv:2603.26057</a>.</span>
+            </li>
 
-hr {
-  margin: 30px 0;
-}</style>
+            <li>
+              <cite>An index formula for families of end-periodic Dirac operators.</cite>
+              <span class="reference-details"> <em>Compositio Mathematica </em> (2026). <a href="https://arxiv.org/abs/2508.06029">arXiv:2508.06029</a>.</span>
+            </li>
 
-<html>
-<div class="app">
-<div class="heading">
-<span class="title"><a href="index.html">Alex R. Taylor</a></span>
-<span class="description">PhD candidate in the Mathematics Department at the University of Illinois Urbana-Champaign.</span>
-<ul class ="nav">
-  <li><a href="research.html">Research</a></li>
-  <li><a href="notes.html">Notes</a></li>
-</ul>
-<hr>
-</div>
-</div>
+            <li>
+              <cite>On a General Class of A-functions.</cite>
+              <span class="reference-details">With J. Burnett. <a href="https://arxiv.org/abs/2202.13512">arXiv:2202.13512</a>.</span>
+            </li>
+
+          </ol>
+        </div>
+      </section>
+
+<!--
+          <h3>Research summary</h3>
+          <p>My current research is centered around the index theory of Dirac operators on non-compact spaces. In my thesis work I established an index formula for families of end-periodic Dirac operators using heat equation methods and renormalized integrals. As a continuation of that work, I'm currently investigating families Seiberg-Witten invariants via families of end-periodic Dirac operators.</p>
+          <p>Broadly speaking, my research is driven by the principle that one can understand geometric and topological structure by studying differential equations, either by analyzing the solution space directly or through invariants such as the Fredholm index. Recently we have seen a proliferation of interesting geometric invariants constructed from PDEs, including spectral invariants like the eta invariant, and gauge-theoretic invariants like Seiberg-Witten, which have been used to study positive scalar curvature metrics and to distinguish smooth structures.</p> -->
+
+      <section class="section" id="conferences" aria-labelledby="conferences-heading">
+        <h2 id="conferences-heading">Conferences</h2>
+        <div class="section-content">
+          <h3>Conferences you may have met me at</h3>
+          <ul class="conference-list">
+            <li>GLaMP 2025 (University of Kentucky)</li>
+            <li>GSTGC 2025 (University of Indiana Bloomington)</li>
+            <li>30th SCGAS (University of California Irvine)</li>
+            <li>From Global to Microlocal Analysis (MIT)</li>
+            <li>GLaMP 2024 (Michigan State University)</li>
+            <li>Workshop on analysis on singular spaces and index theory (University of Auckland, remote)</li>
+            <li>2023 Midwest Topology Seminar (UIUC)</li>
+          </ul>
+
+          <h3>Talks</h3>
+          <ul class="talk-list">
+
+            <li>
+              <cite>Categorifying spectral asymmetry</cite>
+              <span class="reference-details">Symplectic Geometry and Mathematical Physics Seminar, BICMR, November 17, 2026. <a href="https://bicmr.pku.edu.cn/content/show/49-4061.html">Link</a></span>
+            </li>
+
+            <li>
+              <cite>Families index for end-periodic Dirac operators and gravitational anomalies</cite>
+              <span class="reference-details">GLaMP 2025, University of Kentucky, June 6, 2025. <a href="docs/GLaMP2025-slides.pdf">Slides</a></span>
+            </li>
+
+            <li>
+              <cite>An index formula for families of end-periodic Dirac operators</cite>
+              <span class="reference-details">Geometric Analysis Seminar, University of Illinois Urbana-Champaign, May 6, 2025. <a href="docs/GAseminar2025-slides.pdf">Slides</a></span>
+            </li>
+
+            <li>
+              <cite>A new end-periodic Bismut-Cheeger eta form</cite>
+              <span class="reference-details">GSTGC 2025, University of Indiana Bloomington, April 13, 2025.</span>
+            </li>
+
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="notes" aria-labelledby="notes-heading">
+        <h2 id="notes-heading">Notes</h2>
+        <div class="section-content">
+          <p>Expository notes I've written for classes, talks, etc. For the most part they do not contain original material.</p>
+
+          <!-- Each note has a PDF link and a native HTML details element.
+               Duplicate a list item to add a new note. No JavaScript is needed. -->
+          <ul class="note-list">
+            <li class="note">
+              <a class="pdf-link" href="docs/ymconservationlaws.pdf" aria-label="PDF: Conservation laws for Yang-Mills Lagrangians">pdf</a>
+              <details id="notes9">
+                <summary><span class="abs-link">abs</span><span>Conservation laws for Yang-Mills Lagrangians</span></summary>
+                <p class="abstract"><strong>Abstract:</strong> Notes on gauge theory for principal bundles, Yang-Mills Lagrangians, and conservation laws. Written during a reading course on gauge theory with Gabriele La Nave at UIUC.</p>
+              </details>
+            </li>
+            <li class="note">
+              <a class="pdf-link" href="docs/connections-v1.pdf" aria-label="PDF: Connections and vector bundles">pdf</a>
+              <details id="notes7">
+                <summary><span class="abs-link">abs</span><span>Connections and vector bundles</span></summary>
+                <p class="abstract"><strong>Abstract:</strong> Notes on the theory of connections on smooth vector bundles starting from the basics.</p>
+              </details>
+            </li>
+            <li class="note">
+              <a class="pdf-link" href="docs/complexgeo.pdf" aria-label="PDF: Complex geometry">pdf</a>
+              <details id="notes8">
+                <summary><span class="abs-link">abs</span><span>Complex geometry</span></summary>
+                <p class="abstract"><strong>Abstract:</strong> Notes on the complexification of real vector bundles, complex local coordinates, and almost complex structures.</p>
+              </details>
+            </li>
+            <li class="note">
+              <a class="pdf-link" href="docs/tangentspace.pdf" aria-label="PDF: Equivalent definitions of the tangent space">pdf</a>
+              <details id="notes1">
+                <summary><span class="abs-link">abs</span><span>Equivalent definitions of the tangent space</span></summary>
+                <p class="abstract"><strong>Abstract:</strong> We prove the equivalence of several common definitions of the tangent space on a smooth manifold, and then show that this equivalence is &quot;natural&quot; in the sense that the associated differentials are related via factorization through the corresponding isomorphism between any two tangent spaces.</p>
+              </details>
+            </li>
+            <li class="note">
+              <a class="pdf-link" href="docs/liegroups.pdf" aria-label="PDF: Lie groups and quotient manifolds">pdf</a>
+              <details id="notes2">
+                <summary><span class="abs-link">abs</span><span>Lie groups and quotient manifolds</span></summary>
+                <p class="abstract"><strong>Abstract:</strong> We present the quotient manifold theorem: given a smooth, proper, free Lie group action on a smooth manifold, the orbit space is a smooth manifold. Then we explore some important applications of the theorem, such as the construction and characterization of homogeneous spaces.</p>
+              </details>
+            </li>
+            <li class="note">
+              <a class="pdf-link" href="docs/liealgebras.pdf" aria-label="PDF: Lie algebras and exponential maps">pdf</a>
+              <details id="notes5">
+                <summary><span class="abs-link">abs</span><span>Lie algebras and exponential maps</span></summary>
+                <p class="abstract"><strong>Abstract:</strong> We present a proof of the closed subgroup theorem for Lie groups using the machinery of Lie algebras and exponential maps. Along the way, we introduce all of the necessary background information about vector fields and Lie algebras.</p>
+              </details>
+            </li>
+            <li class="note">
+              <a class="pdf-link" href="docs/idealtetrahedra.pdf" aria-label="PDF: Shape parameters of ideal tetrahedra">pdf</a>
+              <details id="notes3">
+                <summary><span class="abs-link">abs</span><span>Shape parameters of ideal tetrahedra</span></summary>
+                <p class="abstract"><strong>Abstract:</strong> We define the notion of ideal tetrahedron and the shape parameters associated with its edges in hyperbolic space and prove some basic facts about them. Report for &quot;Algorithmic topology and geometry of 3-manifolds&quot; with Nathan Dunfield.</p>
+              </details>
+            </li>
+            <li class="note">
+              <a class="pdf-link" href="docs/ktheory.pdf" aria-label="PDF: Topological and operator K-theory">pdf</a>
+              <details id="notes6">
+                <summary><span class="abs-link">abs</span><span>Topological and operator K-theory</span></summary>
+                <p class="abstract"><strong>Abstract:</strong> Using the <i>K</i><sub>0</sub> group of a compact Hausdorff space to motivate the definition of the <i>K</i><sup>0</sup> group of a <i>C</i><sup>*</sup>-algebra, we introduce operator K-theory as a non-commutative analogue of topological K-theory.</p>
+              </details>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a href="#top">Back to top ↑</a>
+    </footer>
+  </div>
+</body>
 </html>
-<div class="app">
-<img style="float:right; border: 3px solid #0a3c58" src="/assets/image.jpg" width="200"></a>
-
-<div class="content">
-I'm broadly interested in differential geometry and index theory. My current research is focused on index theory on non-compact spaces via heat equation methods, and related geometric invariants. My advisor is Pierre Albin.
-
-<h4> Conferences you may have met me at </h4>
-<ul>
-<li>GLaMP 2025 (University of Kentucky) </li>
-<li>GSTGC 2025 (University of Indiana Bloomington) </li>
-<li>30th SCGAS (University of California Irvine)</li>
-<li>From Global to Microlocal Analysis (MIT)</li>
-<li>GLaMP 2024 (Michigan State University)</li>
-<li> Workshop on analysis on singular spaces and index theory (University of Auckland, remote) </li>
-<li>2023 Midwest Topology Seminar (UIUC) </li>
-</ul>
-
-<h4> Contact </h4>
-alext3 (at) illinois.edu
-</div>
-</div>
